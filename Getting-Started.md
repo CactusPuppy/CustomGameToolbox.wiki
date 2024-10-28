@@ -1,0 +1,4 @@
+- Hold Interact (F on PC, L3/Left Stick Down on Console)
+- WASD/LStick to select
+- Primary Fire (lclick, right trigger) to select
+- Secondary Fire (rclick, left trigger) to go back
