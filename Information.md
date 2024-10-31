@@ -40,7 +40,7 @@ These 4 displays measure the damage/healing per second dealt/received by the pla
 > When measuring over-time effects, enabling the `Optimize DPS/HPS Meters` setting will ensure that the display shows the most accurate number possible.
 
 <details>
-	<summary>FAQ: Why is Optimize for Over Time Effects is a thing?</summary>
+	<summary>FAQ: Why is Optimize for Over Time Effects a thing?</summary>
 
 	To avoid excessive server load, Overwatch currently processes over-time effects
 	once every 12 game ticks. Without accounting for this when measuring
