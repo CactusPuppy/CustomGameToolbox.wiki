@@ -6,7 +6,7 @@ This page of the menu contains toggles to enable/disable informational displays,
 ## Exact Health
 The exact current health of the player, including decimal places which are normally hidden from the player.
 ## Distance to Crosshair
-Measures the distance from the player’s eye position to the first collision along the player’s facing direction. Includes (?) all players and their player-owned objects (i.e. barriers, turrets, deployables)
+Measures the distance from the player’s eye position to the first collision along the player’s facing direction. Includes all players and their player-owned objects (i.e. barriers, turrets, deployables)
 ## Is On Objective
 Whether or not the player is currently within the bounds of the currently active objective.
 ## Position/Facing
