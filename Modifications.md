@@ -2,7 +2,7 @@ This page of the menu contains toggleable modifications which affect the entire 
 ## Faster Abilities
 As a rule of thumb, this modification increases the potential uptime of all abilities. More specifically:
 - Cooldowns are reduced to 1 second
-- Abilities with multiple charges are refilled more rapidly
+- Abilities with multiple charges (e.g. Tracer's Blink, Junkrat's Concussion Mine) gain 1 charge every second
 - Abilities which have resource meters (e.g. D.Va's Defense Matrix and Moira's Biotic Energy) are refilled to full periodically
 - Ultimates are charged to 100% instantly.
 
