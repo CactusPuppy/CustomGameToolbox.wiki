@@ -91,9 +91,20 @@ Once a bot has a recorded replay, within a bot's Edit menu, the option "Play Rep
 > [!NOTE]
 > When a bot is playing back a replay, it cannot be edited any way, meaning its Edit menu cannot be opened. Therefore, to stop playback of replays, the `Stop All Replays` option under `Dummy Bots` can be used. Replay playback will also stop if the bot dies during playback.
 
+#### Replay Playback Limitations
+
+> [!WARNING]
+> Due to Workshop bugs and limitations, bots playing back player actions are not 100% accurate. See below for a partial list of snags which may arise when recording and playing back replays.
+
+- Abilities such as Reinhardt's Charge and Mauga's Overrun which have forced movement do not record turns.
+- Dummy bots have all hero-specific options set to "Off" (or the first available option). This means that replays recorded with hero-specific options set to other options will not play back accurately. This typically affects the following heroes (list is non-exhaustive):
+	- D.Va - Hold Boosters
+	- Mercy - Toggle Beam, Guardian Angel Target Priority, Toggle Angelic Descent, Caduceus Blaster Input
+	- Lucio - Hold to Crossfade, Wall Jump on Release
+- Replays are not perfectly precise, and may exhibit compounding errors as playback progresses. In addition, two loops of the same set of replays may not result in the same outcome for unknown reasons.
 ### Deleting a Replay
 From within a bot's Edit menu, the `Delete Replay` button will immediately erase the bot's currently saved replay. To quickly clear all replays from all bots, the `Dummy Bots` page also has a `Delete All Replays` button.
 
-> [!WARNING]
+> [!CAUTION]
 > `Delete All Replays` does NOT have a confirmation screen.
 
