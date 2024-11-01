@@ -88,8 +88,9 @@ After a brief countdown, the recording will begin, and any actions performed by 
 ### Playing Back a Replay
 Once a bot has a recorded replay, within a bot's Edit menu, the option "Play Replay" will replace "Record Replay." Alternatively, from within the Dummy Bots page of the main menu, pressing "Play All Replays" will play all recorded replays simultaneously.
 
-> [!NOTE]
-> When a bot is playing back a replay, it cannot be edited any way, meaning its Edit menu cannot be opened. Therefore, to stop playback of replays, the `Stop All Replays` option under `Dummy Bots` can be used. Replay playback will also stop if the bot dies during playback.
+When a bot is playing back a replay, it cannot be edited any way, meaning its Edit menu cannot be opened. Therefore, to stop playback of replays, the `Stop All Replays` option under `Dummy Bots` can be used. Replay playback will also stop if the bot dies during playback.
+
+Once all bots have reached the end of their replays, by default, all replays will loop. This can be changed via the Workshop setting `Loop Replay Playback` in the Workshop Settings.
 
 #### Replay Playback Limitations
 
