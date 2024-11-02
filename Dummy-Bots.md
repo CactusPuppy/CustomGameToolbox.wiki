@@ -10,6 +10,8 @@ There are two options for creating a bot:
 
 > [!WARNING]
 > Bots are summoned into the first available player slot, and are deleted if an actual player joins into the slot the bot is currently occupying. Therefore, it is highly recommended that all players be present when the lobby starts.
+> 
+> In addition, dummy bot creation can fail if there are too many players or bots in the lobby.
 
 A dummy bot is, for the most part, indistinguishable from a normal player who is AFK. A punching bag, meanwhile, is similar to a dummy bot, but with 1250 additional health added to it. Punching bags also try to maintain a certain proportion of their HP (default 80%, configurable in Workshop Settings).
 
@@ -41,6 +43,8 @@ Selecting this option will open a submenu with all the controllable buttons the 
 - HOLDING – the bot will hold this button down
 - SPAMMING – the bot will periodically press this button for 4 game ticks
 	- By default, the period between presses is 1 second. This can be configured in the Workshop Settings
+
+In addition, pressing Reload while in this submenu will cause the dummy bot to hold down the selected button until Reload is released. This can be useful for abilities such as Sigma's Experimental Barrier which are sensitive to the duration for which a button is held down.
 
 ### Reset Bot Positions
 When selected from the Dummy Bots page, every bot will be moved to the first valid position in this list:
