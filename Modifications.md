@@ -24,6 +24,6 @@ When set to OFF, prevents the self-heal passive added in Season 9 AND shield hea
 ## Disable Mode Completion
 Prevents the built-in game mode logic from causing the match to end.
 
-> [!CAUTION]
-> On newer gamemodes, such as Push, this modification does not work due to Workshop bugs.
+> [!WARNING]
+> On Push and Clash, this modification does not work due to a Workshop bug.
 
