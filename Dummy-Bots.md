@@ -89,7 +89,7 @@ Hold Interact to end the recording, save the replay, and return to Bot Editing m
 <details>
     <summary>Q: What determines the maximum size of a replay?</summary>
 
-    The maximum size of a replay is determined by the maximum length of an array in the Workshop – 1000. Each button or other type of information is recorded to a separate array, or what you might think of as a "track" in audio/video terms. Only changes in values are recorded to the "track." As a result, only 1000 changes of any given value can be recorded, and this is ultimately what determines the maximum size of a replay.
+The maximum size of a replay is determined by the maximum length of an array in the Workshop – 1000. Each button or other type of information is recorded to a separate array, or what you might think of as a "track" in audio/video terms. Only changes in values are recorded to the "track." As a result, only 1000 changes of any given value can be recorded, and this is ultimately what determines the maximum size of a replay.
 </details>
 
 > [!TIP]
