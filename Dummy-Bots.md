@@ -80,15 +80,25 @@ Replays record the following information every tick:
 - Currently Equipped Weapon
 
 ### Recording a Replay
-To record a set of actions for a replay, open the Edit Bot menu for the bot for whom you would like to record a replay by pressing Secondary Fire while placing your crosshair over the bot in Bot Editing Mode, then select `Record Replay`.
+To record a set of actions for a replay, open the Edit Bot menu for the bot for whom you would like to record a replay by pressing Secondary Fire while placing your crosshair over the bot in Bot Editing Mode, then select `Record Replay`. After a brief countdown, the recording will begin, and any actions performed by the player will be recorded.
 
-After a brief countdown, the recording will begin, and any actions performed by the player will be recorded. Hold Interact to end the recording, save the replay, and return to Bot Editing mode. Dying while recording a replay will also end the recording.
+Hold Interact to end the recording, save the replay, and return to Bot Editing mode. The recording will also automatically end if:
+- The player recording the replay dies
+- The replay exceeds the size limit for replays
 
-> [!NOTE]
-> If there are any other bots with saved replays when starting a recording, those bots will play their replays back simultaneously as the new replay is recorded. This behavior makes it possible to record replays which interact with each other, but if needed, this behavior can be disabled via the Workshop Settings.
+<details>
+    <summary>Q: What determines the maximum size of a replay?</summary>
 
-> [!IMPORTANT]
-> Once a bot has a replay recorded, the replay will need to be deleted before a new replay can be recorded. See [Deleting a Replay](#deleting-a-replay).
+    The maximum size of a replay is determined by the maximum length of an array in the Workshop – 1000. Each button or other type of information is recorded to a separate array, or what you might think of as a "track" in audio/video terms. Only changes in values are recorded to the "track." As a result, only 1000 changes of any given value can be recorded, and this is ultimately what determines the maximum size of a replay.
+</details>
+
+> [!TIP]
+> In most typical replays, facing direction is the primary factor in the size of a replay. Therefore, whenever possible, avoid continuously changing your facing direction (this is unavoidable if recoil comes into play, however).
+
+Once a bot has a replay recorded, the replay will need to be deleted before a new replay can be recorded. See [Deleting a Replay](#deleting-a-replay).
+
+If there are any other bots with saved replays when starting a recording, those bots will play their replays back simultaneously as the new replay is recorded. This behavior makes it possible to record replays which interact with each other, but if needed, this behavior can be disabled via the Workshop Settings.
+
 ### Playing Back a Replay
 Once a bot has a recorded replay, within a bot's Edit menu, the option "Play Replay" will replace "Record Replay." Alternatively, from within the Dummy Bots page of the main menu, pressing "Play All Replays" will play all recorded replays simultaneously.
 
@@ -98,8 +108,7 @@ Once all bots have reached the end of their replays, by default, all replays wil
 
 #### Replay Playback Limitations
 
-> [!WARNING]
-> Due to Workshop bugs and limitations, bots playing back player actions are not 100% accurate. See below for a partial list of snags which may arise when recording and playing back replays.
+Due to Workshop bugs and limitations, bots playing back player actions are not 100% accurate. See below for a partial list of snags which may arise when recording and playing back replays.
 
 - Abilities such as Reinhardt's Charge and Mauga's Overrun which have forced movement do not record turns.
 - Dummy bots have all hero-specific options set to "Off" (or the first available option). This means that replays recorded with hero-specific options set to other options will not play back accurately. This typically affects the following heroes (list is non-exhaustive):
@@ -107,6 +116,7 @@ Once all bots have reached the end of their replays, by default, all replays wil
 	- Mercy - Toggle Beam, Guardian Angel Target Priority, Toggle Angelic Descent, Caduceus Blaster Input
 	- Lucio - Hold to Crossfade, Wall Jump on Release
 - Replays are not perfectly precise, and may exhibit compounding errors as playback progresses. In addition, two loops of the same set of replays may not result in the same outcome for unknown reasons.
+
 ### Deleting a Replay
 From within a bot's Edit menu, the `Delete Replay` button will immediately erase the bot's currently saved replay. To quickly clear all replays from all bots, the `Dummy Bots` page also has a `Delete All Replays` button.
 
