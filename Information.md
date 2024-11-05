@@ -42,11 +42,7 @@ These 4 displays measure the damage/healing per second dealt/received by the pla
 <details>
 	<summary>FAQ: Why is Optimize for Over Time Effects a thing?</summary>
 
-	To avoid excessive server load, Overwatch currently processes over-time effects
-	once every 12 game ticks. Without accounting for this when measuring
-	over the course of one second (62.5 game ticks), DPS/HPS measurements will 
-	always appear to show a slightly inaccurate value due to the fact that one second 
-	worth of game ticks does not divide evenly into a period of 12 game ticks.
+To avoid excessive server load, Overwatch currently processes over-time effects once every 12 game ticks. Without accounting for this when measuring over the course of one second (62.5 game ticks), DPS/HPS measurements will  always appear to show a slightly inaccurate value due to the fact that one second worth of game ticks does not divide evenly into a period of 12 game ticks.
 </details>
 
 ## Status Effects
