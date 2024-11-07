@@ -1,7 +1,9 @@
 ## General
 
 > [!CAUTION]
-> For reasons that are unknown at this time, swapping players mid-game causes the lobby to crash. Avoid moving players between teams while the lobby is active.
+> Due to the large number of player-specific rules which are contained within the toolbox, and all player-specific rules being instantly reevaluated when moving a player directly between teams, moving a player directly between teams will crash the server. This is most likely unavoidable and cannot be solved at the moment.
+>
+> As a workaround, please move players to spectator before moving them to the other team. This should prevent crashing.
 
 ## Modifications
 
