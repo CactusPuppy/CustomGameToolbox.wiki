@@ -90,10 +90,9 @@ Hold Interact to end the recording, save the replay, and return to Bot Editing m
     <summary>Q: What determines the maximum size of a replay?</summary>
 
 The maximum size of a replay is determined by the maximum length of an array in the Workshop – 1000. Each button or other type of information is recorded to a separate array, or what you might think of as a "track" in audio/video terms. Only changes in values are recorded to the "track." As a result, only 1000 changes of any given value can be recorded, and this is ultimately what determines the maximum size of a replay.
-</details>
 
-> [!TIP]
-> In most typical replays, facing direction is the primary factor in the size of a replay. Therefore, whenever possible, avoid continuously changing your facing direction (this is unavoidable if recoil comes into play, however).
+Facing directions are stored using an experimental technique which raises the maximum number of elements to 1,000,000 at the cost of extra server load.
+</details>
 
 Once a bot has a replay recorded, the replay will need to be deleted before a new replay can be recorded. See [Deleting a Replay](#deleting-a-replay).
 
