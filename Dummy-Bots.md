@@ -105,6 +105,9 @@ When a bot is playing back a replay, it cannot be edited any way, meaning its Ed
 
 Once all bots have reached the end of their replays, by default, all replays will loop. This can be changed via the Workshop setting `Loop Replay Playback` in the Workshop Settings.
 
+#### Adjusting Playback Delay
+It may be desirable to fine tune the timing of a replay without needing to re-record it, or to adjust for netcode. Therefore, in the bot Edit menu, under `Edit Replay`, the delay in frames can be adjusted before a replay begins.
+
 #### Replay Playback Limitations
 
 Due to Workshop bugs and limitations, bots playing back player actions are not 100% accurate. See below for a partial list of snags which may arise when recording and playing back replays.
