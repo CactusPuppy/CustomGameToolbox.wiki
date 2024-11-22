@@ -37,7 +37,7 @@ Whether the player is currently attached to a wall.
 These 4 displays measure the damage/healing per second dealt/received by the player over the past second, or the past 0.384 seconds when the setting `5. Information > Optimize DPS/HPS Meters for Over Time Effects` is enabled.
 
 > [!TIP]
-> When measuring over-time effects, enabling the `Optimize DPS/HPS Meters` setting will ensure that the display shows the most accurate number possible.
+> When measuring over-time effects, setting `HPS/DPS Meter Optimization` to `Over Time` (see [[Config]]) or enabling the `Optimize DPS/HPS Meters` setting will ensure that the display shows the most accurate number possible.
 
 <details>
 	<summary>FAQ: Why is Optimize for Over Time Effects a thing?</summary>
