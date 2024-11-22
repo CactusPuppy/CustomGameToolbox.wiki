@@ -16,3 +16,6 @@ Faster Value Updating will step by 1 second instead of 0.1 seconds.
 This value controls the simulation speed of the game (in %) when the Slow Motion modification is active.
 
 Faster Value Updating will increase the speed at which adjustment happens.
+
+## Interact Destroys Deployables In Replay
+Controls whether or not dummy bots will be prompted to actually destroy their deployable while replaying and being told to press Interact. This has the side-effect of possibly deploying a new turret during replays if the ability is not on cooldown.
