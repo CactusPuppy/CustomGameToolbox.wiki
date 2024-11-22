@@ -113,6 +113,8 @@ It may be desirable to fine tune the timing of a replay without needing to re-re
 Due to Workshop bugs and limitations, bots playing back player actions are not 100% accurate. See below for a partial list of snags which may arise when recording and playing back replays.
 
 - Abilities such as Reinhardt's Charge and Mauga's Overrun which have forced movement do not record turns.
+- Certain heroes who utilize Interact to destroy deployables (such as Illari, Torbjorn) do not do so as Dummy Bots. Instead, pressing the corresponding button again as a Dummy Bot is how the deployable is destroyed.
+  - The toolbox will not attempt to compensate for this behavior by default, since if the ability is not on cooldown, a new instance of the deployable would be created. However, if this behavior is desired, a configuration option to enable deployable destruction compensation (making the bot press the button required to destroy its own deployable if the recording pressed Interact) is provided under `Interact Destroys Deployables In Replay`.
 - Dummy bots have all hero-specific options set to "Off" (or the first available option). This means that replays recorded with hero-specific options set to other options will not play back accurately. This typically affects the following heroes (list is non-exhaustive):
 	- D.Va - Hold Boosters
 	- Mercy - Toggle Beam, Guardian Angel Target Priority, Toggle Angelic Descent, Caduceus Blaster Input
