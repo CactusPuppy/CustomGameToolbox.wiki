@@ -1,4 +1,5 @@
 ## General
+- Currently, pasting `compile.ow` will only enable the Hybrid and Clash gamemodes, as those are the only non-modified core game modes automatically accessible via pasting lobby settings. To enable the rest of the core gamemodes, you will need to guess (or remember the position of) the game mode cards which represent the game modes you wish to enable.
 
 > [!CAUTION]
 > Due to the large number of player-specific rules which are contained within the toolbox, and all player-specific rules being instantly reevaluated when moving a player directly between teams, moving a player directly between teams will crash the server. This is most likely unavoidable and cannot be solved at the moment.
