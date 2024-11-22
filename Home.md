@@ -10,3 +10,4 @@ Information on how to use CactusPuppy's Toolbox can be found here, including ins
   - [[Modifications]]
   - [[Tools]]
   - [[Dummy Bots]]
+  - [[Config]]
