@@ -1,10 +1,14 @@
 This page houses miscellaneous tools which don't fit any of the other categories.
+
 ## Set/Clear Respawn Point
 Enables the player to define their current location as the place they will return to when they respawn. Once a custom respawn point has been set, it must be cleared before a new respawn point can be set. Respawn points are per player.
+
 ## Change Hero
 Allows the player to change their hero from anywhere in the world at any time.
+
 ## Enable/Disable NoClip
-Toggles free flight for the player. While noclipping, the player will not collide with the environment or other players and cannot be targeted by attacks.
+Toggles free flight for the player. While noclipping, the player will be invisible, not collide with the environment or other players, and be unable to be targeted by attacks.
+
 > [!CAUTION]
 > Players are still vulnerable to death barriers while noclipping. Be sure not to fly too low!
 
