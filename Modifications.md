@@ -11,6 +11,8 @@ As a rule of thumb, this modification increases the potential uptime of all abil
 
 ## Increased Damage Dealt
 Causes all players to deal 3 times more damage.
+## Unkillable
+Makes all players and bots unkillable. If an instance of damage would normally kill a player, they are instead left alive with 1HP. Does not work against environmental damage.
 ## Reduced Damage Taken
 Causes all players to receive only 10% of the damage they would normally take.
 ## Slow Motion
