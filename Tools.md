@@ -29,13 +29,9 @@ When selected, attempts to return the game mode to the Assembling Heroes phase.
 
 
 ## Third Person Camera
-When "Enable 3rd Person" is first selected, the player's camera will enter a third-person perspective behind the player. The player's hero will be frozen in place, and the player will then be able to adjust the camera's position using their movement keys, crouch, and jump. Selecting "Set 3P Camera Pos" will exit this adjustment mode and allow the player to move around normally.
+When "Enable 3rd Person" is first selected, the player's camera will enter a third-person perspective in front of the player. The player's hero will be frozen in place, and the player will then be able to adjust the camera's position using their movement input, look-around input, crouch, and jump. Selecting "Set 3P Camera Pos" will exit this adjustment mode and allow the player to move around normally.
 
-The 3rd person camera is disabled while the player is using their scope (on heroes whose weapons have scopes). Selecting "Stop 3rd Person" will disable the third-person camera and return the camera back to the player's normal perspective.
-
-> [!NOTE]
-> The 3rd person camera will attempt to point to the same location that the hero model is pointing, which can result in noticeable camera snapping when looking around. The further away the camera is placed from the hero's eye position, the worse this snapping will be.
-
+Selecting "Stop 3rd Person" will disable the third-person camera and return the camera back to the player's normal perspective.
 
 ## Pause/Unpause Match Time
 Prevents the match timer from counting down. By default, match time is automatically paused once the game is in progress to grant players time to set up various scenarios, though this can be configured in the Workshop settings.
@@ -46,5 +42,5 @@ Setup time is skipped automatically by default – this behavior can be changed 
 ## End Match
 When selected, a confirmation screen double-checks that the player actually intends to end the match. If confirmed, the match is immediately ended, and the post-match flow is automatically skipped – skipping the post-match flow can be changed in the Workshop Settings if needed.
 
-## Unlock All Buttons
-A failsafe measure which will forcibly restore default functionality to all buttons. Although this tool should ideally not be needed, bugs may sometimes cause the menu to fail to restore default functionality to some buttons. Therefore, this tool was added as an emergency trapdoor to allow the player to continue to use the toolbox without needing to restart and lose their work.
+## Reset State
+A failsafe measure which will forcibly restore default functionality to all buttons and remove Ghost Mode. Although this tool should ideally not be needed, bugs may sometimes cause the menu to fail to restore default functionality to some buttons or keep the player in Ghost Mode. Therefore, this tool was added as an emergency trapdoor to allow the player to continue to use the toolbox without needing to restart and lose their work.
