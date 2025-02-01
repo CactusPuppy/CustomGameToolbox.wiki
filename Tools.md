@@ -4,7 +4,7 @@ Enables the player to define their current location as the place they will retur
 ## Change Hero
 Allows the player to change their hero from anywhere in the world at any time.
 ## Enable/Disable NoClip
-Toggles free flight for the player. While noclipping, the player will not collide with the environment or other players, though they can be targeted by attacks.
+Toggles free flight for the player. While noclipping, the player will not collide with the environment or other players and cannot be targeted by attacks.
 > [!CAUTION]
 > Players are still vulnerable to death barriers while noclipping. Be sure not to fly too low!
 
