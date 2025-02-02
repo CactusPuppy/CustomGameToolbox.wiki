@@ -64,7 +64,7 @@ Self-explanatory.
 ### What is a Replay?
 A replay is a recording of a series of actions a player performed. Replays can only be replayed via a bot – a player cannot be induced to replay actions another player performed in the past.
 
-Replays record the following information every tick:
+Replays record whether the following information changes every tick:
 - Whether the following buttons are being held down
 	- Primary Fire
 	- Secondary Fire
@@ -82,17 +82,7 @@ Replays record the following information every tick:
 ### Recording a Replay
 To record a set of actions for a replay, open the Edit Bot menu for the bot for whom you would like to record a replay by pressing Secondary Fire while placing your crosshair over the bot in Bot Editing Mode, then select `Record Replay`. After a brief countdown, the recording will begin, and any actions performed by the player will be recorded.
 
-Hold Interact to end the recording, save the replay, and return to Bot Editing mode. The recording will also automatically end if:
-- The player recording the replay dies
-- The replay exceeds the size limit for replays
-
-<details>
-    <summary>Q: What determines the maximum size of a replay?</summary>
-
-The maximum size of a replay is determined by the maximum length of an array in the Workshop – 1000. Each button or other type of information is recorded to a separate array, or what you might think of as a "track" in audio/video terms. Only changes in values are recorded to the "track." As a result, only 1000 changes of any given value can be recorded, and this is ultimately what determines the maximum size of a replay.
-
-Facing directions are stored using an experimental technique which raises the maximum number of elements to 1,000,000 at the cost of extra server load.
-</details>
+Hold Interact to end the recording, save the replay, and return to Bot Editing mode. The recording will also automatically end if the player recording the replay dies.
 
 Once a bot has a replay recorded, the replay will need to be deleted before a new replay can be recorded. See [Deleting a Replay](#deleting-a-replay).
 
@@ -123,7 +113,3 @@ Due to Workshop bugs and limitations, bots playing back player actions are not 1
 
 ### Deleting a Replay
 From within a bot's Edit menu, the `Delete Replay` button will immediately erase the bot's currently saved replay. To quickly clear all replays from all bots, the `Dummy Bots` page also has a `Delete All Replays` button.
-
-> [!CAUTION]
-> `Delete All Replays` does NOT have a confirmation screen.
-
